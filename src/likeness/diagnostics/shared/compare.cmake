@@ -1,0 +1,6 @@
+set(compare_source "${CMAKE_CURRENT_LIST_DIR}/compare.cpp")
+set_source_files_properties("${compare_source}" PROPERTIES LANGUAGE OBJCXX)
+add_executable(compare_check "${compare_source}")
+set_target_properties(compare_check PROPERTIES RUNTIME_OUTPUT_DIRECTORY "${PROJECT_BINARY_DIR}")
+target_link_libraries(compare_check PRIVATE stage_parts)
+add_test(NAME compare_regions COMMAND compare_check --self-test)

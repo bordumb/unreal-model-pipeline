@@ -1,0 +1,29 @@
+out/
+models/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.venv_mica/
+*.uasset
+*.umap
+.env
+
+# All character inputs and generated files are private
+characters/
+in/
+
+# Meshes and skin that come out of Epic's MetaHuman, large or quickly made again
+*.obj
+*.abc
+*.npy
+*.npz
+manual_agent_verts.json
+
+# Keep private workspaces and portrait input files out of source releases.
+/.worktrees/
+/.deepeval/
+.env.*
+/*.jpg
+/*.jpeg
+/*.png

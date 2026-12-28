@@ -1,0 +1,24 @@
+{
+  "hair": {
+    "Hair_S_UpdoBuns": {"has_cards": true, "has_bangs": false, "hairline": "mid", "silhouette": "bun", "nape_clean": true},
+    "Hair_S_Updo": {"has_cards": true, "has_bangs": true, "hairline": "mid", "silhouette": "bun", "nape_clean": true},
+    "Hair_S_UpdoBraids": {"has_cards": true, "has_bangs": true, "hairline": "mid", "silhouette": "bun", "nape_clean": true},
+    "Hair_S_LowPonytail": {"has_cards": true, "has_bangs": false, "hairline": "low", "silhouette": "low_ponytail", "nape_clean": true},
+    "Hair_M_BobSlick": {"has_cards": true, "has_bangs": false, "hairline": "high", "silhouette": "slick_bob", "nape_clean": false},
+    "Hair_S_SlickBack": {"has_cards": true, "has_bangs": false, "hairline": "high", "silhouette": "short_slick", "nape_clean": true},
+    "Hair_S_SweptUp": {"has_cards": true, "has_bangs": false, "hairline": "mid", "silhouette": "short_slick", "nape_clean": true},
+    "Hair_L_Straight": {"has_cards": true, "has_bangs": false, "hairline": "mid", "silhouette": "straight_long", "nape_clean": false},
+    "Hair_L_StraightBangs": {"has_cards": true, "has_bangs": true, "hairline": "mid", "silhouette": "straight_long", "nape_clean": false},
+    "Hair_S_CurlyFade": {"has_cards": true, "has_bangs": false, "hairline": "mid", "silhouette": "short_curly", "nape_clean": true},
+    "Hair_S_Messy": {"has_cards": true, "has_bangs": false, "hairline": "mid", "silhouette": "short_curly", "nape_clean": true}
+  },
+  "brows": {
+    "Eyebrows_M_Unruly": {"has_cards": true, "arch": "soft", "density": "full"},
+    "Eyebrows_M_Full": {"has_cards": true, "arch": "soft", "density": "full"},
+    "Eyebrows_M_Thick": {"has_cards": true, "arch": "soft", "density": "medium"},
+    "Eyebrows_M_FlatThick": {"has_cards": true, "arch": "flat", "density": "full"},
+    "Eyebrows_M_Natural": {"has_cards": true, "arch": "arched", "density": "light"},
+    "Eyebrows_M_SlightArch": {"has_cards": true, "arch": "soft", "density": "faint"},
+    "Eyebrows_M_Dense": {"has_cards": false, "arch": "soft", "density": "full", "note": "Groom-only in UE 5.8 (0 preview card verts)"}
+  }
+}

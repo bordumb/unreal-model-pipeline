@@ -1,0 +1,25 @@
+{
+  "version": 5,
+  "configurePresets": [
+    {
+      "name": "portrait-metal",
+      "displayName": "Native portrait fit and Unreal capture on macOS",
+      "condition": { "type": "equals", "lhs": "${hostSystemName}", "rhs": "Darwin" },
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/../out/cpp",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "LIKENESS_METAL": "ON",
+        "LIKENESS_PHOTO_HAIRLINE": "ON",
+        "LIKENESS_LEGACY_GROUND": "OFF",
+        "LIKENESS_STAGES": "hair;check;read;solve;match;skin;lashes;score;wear_replay;pose_replay;studio_replay;eyes_replay;coat_replay;gloss_replay;studio_live;eyes_live;coat_live;gloss_live"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "portrait-metal", "configurePreset": "portrait-metal" }
+  ],
+  "testPresets": [
+    { "name": "portrait-metal", "configurePreset": "portrait-metal", "output": { "outputOnFailure": true } }
+  ]
+}
